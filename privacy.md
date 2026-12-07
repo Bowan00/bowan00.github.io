@@ -10,7 +10,7 @@ When the owner connects it, Oppi reads the owner's Google Calendar events and Go
 
 ## Where the data goes
 
-Calendar and Drive data stays on the owner's computer. It is not sold, shared, sent to third parties or used for advertising. Oppi's AI runs locally on the owner's computer, so the data is not sent to an outside AI service.
+Calendar and Drive data is stored on the owner's computer and processed by Oppi's AI, which runs locally there. It is not sold, not used for advertising and not shared with anyone else. The only exception is when the owner chooses to have another AI assistant he uses review Oppi's work, in which case that assistant may see parts of Oppi's conversations.
 
 ## How to stop access
 
